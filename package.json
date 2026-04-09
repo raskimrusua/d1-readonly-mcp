@@ -1,0 +1,28 @@
+{
+  "name": "d1-readonly-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for read-only access to Cloudflare D1 databases",
+  "type": "module",
+  "bin": {
+    "d1-readonly-mcp": "./server.js"
+  },
+  "keywords": [
+    "mcp",
+    "cloudflare",
+    "d1",
+    "database",
+    "model-context-protocol",
+    "claude",
+    "read-only"
+  ],
+  "author": "Joshua Mukui <joshkim04@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raskimrusua/d1-readonly-mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  }
+}
